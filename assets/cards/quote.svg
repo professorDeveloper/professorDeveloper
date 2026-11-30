@@ -66,8 +66,8 @@
     
         </style>
         <div class="container">
-          <h3>My rule of thumb is 1/3 of the schedule for design, 1/6 for coding, 1/4 for component testing, and 1/4 for system testing.</h3>
-          <p>- Fred Brooks</p>
+          <h3>Fancy algorithms are slow when n is small, and n is usually small.</h3>
+          <p>- Rob Pike</p>
         </div>
       </div>
     </foreignObject>
