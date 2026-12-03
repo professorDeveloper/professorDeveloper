@@ -66,8 +66,8 @@
     
         </style>
         <div class="container">
-          <h3>If we’d asked the customers what they wanted, they would have said “faster horses”.</h3>
-          <p>- Henry Ford</p>
+          <h3>When you find you have to add a feature to a program, and the program's code is not structured in a convenient way to add the feature, first refactor the program to make it easy to add the feature, then add the feature.</h3>
+          <p>- Kent Beck</p>
         </div>
       </div>
     </foreignObject>
