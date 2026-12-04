@@ -66,8 +66,8 @@
     
         </style>
         <div class="container">
-          <h3>When you find you have to add a feature to a program, and the program's code is not structured in a convenient way to add the feature, first refactor the program to make it easy to add the feature, then add the feature.</h3>
-          <p>- Kent Beck</p>
+          <h3>Is studying computer science the best way to prepare to be a programmer? No. the best way to prepare is to write programs, and to study great programs that other people have written.</h3>
+          <p>- Bill Gates</p>
         </div>
       </div>
     </foreignObject>
