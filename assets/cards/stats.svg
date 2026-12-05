@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Azamov X's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1204, Total Commits  (last year) : 1000, Total PRs: 159, Total Issues: 23, Contributed to (last year): 11</desc>
+        <desc id="descId">Total Stars Earned: 1204, Total Commits  (last year) : 1002, Total PRs: 159, Total Issues: 23, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 30.020689858520647;
+        stroke-dashoffset: 30.006212793960763;
       }
     }
   
