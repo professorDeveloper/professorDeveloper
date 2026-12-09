@@ -66,8 +66,8 @@
     
         </style>
         <div class="container">
-          <h3>No one in the brief history of computing has ever written a piece of perfect software. It's unlikely that you'll be the first.</h3>
-          <p>- Andy Hunt (author)</p>
+          <h3>The cleaner and nicer the program, the faster it's going to run. And if it doesn't, it'll be easy to make it fast.</h3>
+          <p>- Joshua Bloch</p>
         </div>
       </div>
     </foreignObject>
