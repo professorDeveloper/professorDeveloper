@@ -66,8 +66,8 @@
     
         </style>
         <div class="container">
-          <h3>Adding manpower to a late software project makes it later.</h3>
-          <p>- Fred Brooks</p>
+          <h3>Should array indices start at 0 or 1? My compromise of 0.5 was rejected without, I thought, proper consideration.</h3>
+          <p>- Stan Kelly-Bootle</p>
         </div>
       </div>
     </foreignObject>
